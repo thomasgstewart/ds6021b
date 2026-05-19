@@ -1,0 +1,7 @@
+useDynLib(ds6021b, .registration = TRUE)
+importFrom(Rcpp, sourceCpp)
+export(f1)
+export(f2)
+export(f3)
+export(f4)
+export(f5)
